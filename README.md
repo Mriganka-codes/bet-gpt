@@ -16,6 +16,16 @@ A Discord bot that analyzes [Polymarket](https://polymarket.com/) whale tracker 
 - **Rate Limit Handling** — Gracefully handles Groq API rate limits with user-friendly messages
 
 ---
+## Screenshots
+
+<img width="477" height="367" alt="image" src="https://github.com/user-attachments/assets/b2438920-c0cf-4ad7-80bd-183d10a5f7c2" />
+
+---
+
+<img width="485" height="468" alt="image" src="https://github.com/user-attachments/assets/774165b0-fb8f-4622-afe3-f4416b388077" />
+
+
+---
 
 ## 📁 Project Structure
 
