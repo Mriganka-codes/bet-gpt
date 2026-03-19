@@ -1,0 +1,13 @@
+{
+  "name": "degen",
+  "version": "1.0.0",
+  "description": "Discord bot that analyzes Polymarket whale tracker bets using Groq AI",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.0.0",
+    "dotenv": "^17.3.1"
+  }
+}
